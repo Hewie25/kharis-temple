@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 
 function Nav() {
   const [isOpen, setIsOpen] = useState(false);
@@ -30,14 +30,13 @@ function Nav() {
           id="primary-navigation"
           aria-label="Primary navigation"
         >
-          <Link to="/about" className="links" onClick={closeMenu}>About</Link>
-          <Link to="/services" className="links" onClick={closeMenu}>Services</Link>
-          <Link to="/events" className="links" onClick={closeMenu}>Events</Link>
-          <Link to="/gallery" className="links" onClick={closeMenu}>Gallery</Link>
-          <Link to="/contact" className="links" onClick={closeMenu}>Contact</Link>
-          <Link to="/reachout" className="links" onClick={closeMenu}>Reach Out</Link>
-          
-            <Link to="/give" className="links" onClick={closeMenu}><span className="btn btn-sm">Give</span></Link>
+          <NavLink to="/about" className="links" onClick={closeMenu}>About</NavLink>
+          <NavLink to="/services" className="links" onClick={closeMenu}>Services</NavLink>
+          <NavLink to="/events" className="links" onClick={closeMenu}>Events</NavLink>
+          <NavLink to="/gallery" className="links" onClick={closeMenu}>Gallery</NavLink>
+          <NavLink to="/contact" className="links" onClick={closeMenu}>Contact</NavLink>
+          <NavLink to="/reachout" className="links" onClick={closeMenu}>Reach Out</NavLink>
+          <NavLink to="/give" className="links" onClick={closeMenu}><span className="btn btn-sm">Give</span></NavLink>
         </nav>
       </div>
     </div>
