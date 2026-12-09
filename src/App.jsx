@@ -15,7 +15,7 @@ function App() {
   return (
     <>
       <div>
-        <Router>
+        <Router basename={import.meta.env.BASE_URL}>
           <Nav />
             <Routes>
                 <Route path="/" className="active Home" element={<Home />} />
