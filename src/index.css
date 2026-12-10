@@ -616,6 +616,33 @@ body {
   }
 }
 
+/*Testimonies*/
+.testimonies{
+  min-height: 79vh;
+  display: flex;
+  align-items: center;
+}
+
+.testimonies h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: var(--subheading);
+}
+
+
+.recordings{
+  min-height: 79vh;
+  display: flex;
+  align-items: center;
+}
+
+.recordings h2{
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: var(--subheading);
+}
   /*Suggestion Box Styling*/
   .stage { 
       width: 100%;  
@@ -860,6 +887,14 @@ body {
   .section {
     padding: 7px;
   }
+
+  .testimonies{
+  padding: 7px;
+}
+
+.recordings{
+  padding: 7px;
+}
 
   .container {
     padding: 7px;

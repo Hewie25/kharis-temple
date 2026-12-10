@@ -8,6 +8,8 @@ import Contact from './pages/Contact.jsx'
 import Give from './pages/Give.jsx'
 import Gallery from './pages/Gallery.jsx'
 import ReachOut from './pages/ReachOut.jsx';
+import Testimonies from './pages/Testimonies.jsx'
+import Recordings from './pages/Recordings.jsx'
 import Nav from './components/Nav.jsx'
 import Footer from './components/Footer.jsx'
 
@@ -25,6 +27,8 @@ function App() {
                 <Route path="/contact" element={<Contact />}/>
                 <Route path="/gallery" element={<Gallery />} />
                 <Route path="/reachout" element={<ReachOut />}/>
+                <Route path="/testimonies" element={<Testimonies/>} />
+                <Route path="/recordings" element={<Recordings />} />
                 <Route path="/give" element={<Give />} className="menu-toggle"/>
             </Routes>
         </Router>
